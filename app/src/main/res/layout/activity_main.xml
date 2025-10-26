@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout
+    android:background="@color/gray"
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:id="@+id/activityMain"
+    android:padding="20dp">
+
+
+    <TextView
+        android:id="@+id/textResult"
+        android:padding="20dp"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:maxLength="8"
+        android:text="0"
+        android:textColor="@color/green"
+        android:textSize="50sp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintVertical_bias="0.354" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/plusBTN"
+        style="@style/signButton"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_margin="10dp"
+        android:text="+"
+        app:layout_constraintEnd_toStartOf="@+id/minusBTN"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/textResult" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/devideBTN"
+        style="@style/signButton"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_margin="10dp"
+        android:text="/"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/multiplyBTN"
+        app:layout_constraintTop_toBottomOf="@+id/textResult" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/multiplyBTN"
+        style="@style/signButton"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_margin="10dp"
+        android:text="*"
+        app:layout_constraintEnd_toStartOf="@+id/devideBTN"
+        app:layout_constraintStart_toEndOf="@+id/minusBTN"
+        app:layout_constraintTop_toBottomOf="@+id/textResult" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/minusBTN"
+        style="@style/signButton"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_margin="10dp"
+        android:text="-"
+        app:layout_constraintEnd_toStartOf="@+id/multiplyBTN"
+        app:layout_constraintStart_toEndOf="@+id/plusBTN"
+        app:layout_constraintTop_toBottomOf="@+id/textResult" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/eightBTN"
+        style="@style/numberButton"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_margin="10dp"
+        android:onClick="clickNumber"
+        android:text="8"
+        app:layout_constraintEnd_toStartOf="@+id/nineBTN"
+        app:layout_constraintStart_toEndOf="@+id/sevenBTN"
+        app:layout_constraintTop_toBottomOf="@+id/minusBTN" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/sevenBTN"
+        style="@style/numberButton"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_margin="10dp"
+        android:text="7"
+        android:onClick="clickNumber"
+        app:layout_constraintEnd_toStartOf="@+id/eightBTN"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/plusBTN" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/nineBTN"
+        style="@style/numberButton"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_margin="10dp"
+        android:text="9"
+        android:onClick="clickNumber"
+        app:layout_constraintEnd_toStartOf="@+id/CBTN"
+        app:layout_constraintStart_toEndOf="@+id/eightBTN"
+        app:layout_constraintTop_toBottomOf="@+id/multiplyBTN" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/CBTN"
+        style="@style/signButton"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_margin="10dp"
+        android:text="C"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/nineBTN"
+        app:layout_constraintTop_toBottomOf="@+id/devideBTN" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/fourBTN"
+        style="@style/numberButton"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_margin="10dp"
+        android:text="4"
+        android:onClick="clickNumber"
+        app:layout_constraintEnd_toStartOf="@+id/fiveBTN"
+        app:layout_constraintHorizontal_chainStyle="spread"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/sevenBTN" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/sixBTN"
+        style="@style/numberButton"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_margin="10dp"
+        android:text="6"
+        android:onClick="clickNumber"
+        app:layout_constraintEnd_toStartOf="@+id/plsMinsBTN"
+        app:layout_constraintStart_toEndOf="@+id/fiveBTN"
+        app:layout_constraintTop_toBottomOf="@+id/nineBTN" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/fiveBTN"
+        style="@style/numberButton"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_margin="10dp"
+        android:text="5"
+        android:onClick="clickNumber"
+        app:layout_constraintEnd_toStartOf="@+id/sixBTN"
+        app:layout_constraintStart_toEndOf="@+id/fourBTN"
+        app:layout_constraintTop_toBottomOf="@+id/eightBTN" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/plsMinsBTN"
+        style="@style/signButton"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_margin="10dp"
+        android:text="+-"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/sixBTN"
+        app:layout_constraintTop_toBottomOf="@+id/CBTN" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/oneBTN"
+        style="@style/numberButton"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_margin="10dp"
+        android:text="1"
+        android:onClick="clickNumber"
+        app:layout_constraintEnd_toStartOf="@+id/twoBTN"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/fourBTN" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/twoBTN"
+        style="@style/numberButton"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_margin="10dp"
+        android:text="2"
+        android:onClick="clickNumber"
+        app:layout_constraintEnd_toStartOf="@+id/threeBTN"
+        app:layout_constraintStart_toEndOf="@+id/oneBTN"
+        app:layout_constraintTop_toBottomOf="@+id/fiveBTN" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/threeBTN"
+        style="@style/numberButton"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_margin="10dp"
+        android:text="3"
+        android:onClick="clickNumber"
+        app:layout_constraintEnd_toStartOf="@+id/modulsBTN"
+        app:layout_constraintStart_toEndOf="@+id/twoBTN"
+        app:layout_constraintTop_toBottomOf="@+id/sixBTN" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/modulsBTN"
+        style="@style/signButton"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_margin="10dp"
+        android:text="%"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/threeBTN"
+        app:layout_constraintTop_toBottomOf="@+id/plsMinsBTN" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/zeroBTN"
+        style="@style/numberButton"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_margin="10dp"
+        android:text="0"
+        android:onClick="clickNumber"
+        app:layout_constraintEnd_toEndOf="@+id/oneBTN"
+        app:layout_constraintStart_toStartOf="@+id/oneBTN"
+        app:layout_constraintTop_toBottomOf="@+id/oneBTN" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/decimalPointBTN"
+        style="@style/numberButton"
+        android:layout_width="70dp"
+        android:layout_height="70dp"
+        android:layout_margin="10dp"
+        android:text="."
+        android:onClick="clickNumber"
+        app:layout_constraintEnd_toEndOf="@+id/twoBTN"
+        app:layout_constraintStart_toStartOf="@+id/twoBTN"
+        app:layout_constraintTop_toBottomOf="@+id/twoBTN" />
+
+    <androidx.appcompat.widget.AppCompatButton
+        android:id="@+id/equalBTN"
+      android:background="@drawable/equal_btn_bkg"
+        android:textColor="@color/white"
+        android:textSize="20sp"
+        android:layout_width="165dp"
+        android:layout_height="65dp"
+        android:layout_margin="10dp"
+        android:text="="
+        app:layout_constraintEnd_toEndOf="@+id/modulsBTN"
+        app:layout_constraintStart_toStartOf="@+id/threeBTN"
+        app:layout_constraintTop_toBottomOf="@+id/threeBTN" />
+
+
+</androidx.constraintlayout.widget.ConstraintLayout>
